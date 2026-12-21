@@ -3,6 +3,12 @@
   
     <url>
     
+      <loc>https://speciale.ar/publication/descover/</loc>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
+    </url>
+  
+    <url>
+    
       <loc>https://speciale.ar/publication/lamar/</loc>
       <lastmod>2022-11-15T00:00:00+00:00</lastmod>
     </url>
@@ -130,7 +136,7 @@
     <url>
     
       <loc>https://speciale.ar/</loc>
-      <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -143,6 +149,13 @@
     
       <loc>https://speciale.ar/publication_types/1/</loc>
       <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <priority>0</priority>
+    </url>
+  
+    <url>
+    
+      <loc>https://speciale.ar/publication_types/3/</loc>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -217,7 +230,7 @@
     <url>
     
       <loc>https://speciale.ar/tags/deep-learning/</loc>
-      <lastmod>2014-01-01T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -287,7 +300,7 @@
     <url>
     
       <loc>https://speciale.ar/authors/marc-pollefeys/</loc>
-      <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -343,7 +356,7 @@
     <url>
     
       <loc>https://speciale.ar/authors/pablo-speciale/</loc>
-      <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -376,7 +389,7 @@
     <url>
     
       <loc>https://speciale.ar/tags/privacy-preserving/</loc>
-      <lastmod>2021-06-19T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -397,7 +410,7 @@
     <url>
     
       <loc>https://speciale.ar/publication/</loc>
-      <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
     </url>
   
     <url>
@@ -423,6 +436,13 @@
     
       <loc>https://speciale.ar/authors/silvano-galliani/</loc>
       <lastmod>2021-06-21T00:00:00+00:00</lastmod>
+      <priority>0</priority>
+    </url>
+  
+    <url>
+    
+      <loc>https://speciale.ar/authors/simona-kocour/</loc>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -471,7 +491,7 @@
     <url>
     
       <loc>https://speciale.ar/authors/torsten-sattler/</loc>
-      <lastmod>2016-10-08T00:00:00+00:00</lastmod>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   
@@ -479,6 +499,13 @@
     
       <loc>https://speciale.ar/authors/viktor-larsson/</loc>
       <lastmod>2022-11-15T00:00:00+00:00</lastmod>
+      <priority>0</priority>
+    </url>
+  
+    <url>
+    
+      <loc>https://speciale.ar/authors/zuzana-kukelova/</loc>
+      <lastmod>2026-11-01T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
   

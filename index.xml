@@ -6,8 +6,20 @@
     <description>Recent content on </description>
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Nov 2022 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>DescOver: Descriptor Overlap Leaks the Image</title>
+      <link>https://speciale.ar/publication/descover/</link>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://speciale.ar/publication/descover/</guid>
+      <description>&lt;h3&gt;Video&lt;/h3&gt;
+
+&lt;iframe width=&#34;700&#34; height=&#34;400&#34; src=&#34;https://www.youtube.com/embed/0nGUmpXrzXg&#34; title=&#34;DescOver: Descriptor Overlap Leaks the Image&#34; frameborder=&#34;0&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen&gt;&lt;/iframe&gt;
+</description>
+    </item>
     
     <item>
       <title>LaMAR: Benchmarking Localization and Mapping for AR</title>
@@ -78,7 +90,7 @@
 
 
 &lt;video controls &gt;
-  &lt;source src=&#34;https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_short.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://web.archive.org/web/20210507190724if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_short.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 
 &lt;h2&gt;ECCV Full Video&lt;/h2&gt;
@@ -99,7 +111,7 @@
 
 
 &lt;video controls &gt;
-  &lt;source src=&#34;https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_talk.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://web.archive.org/web/20210507185126if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_talk.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 </description>
     </item>
@@ -153,7 +165,7 @@ state-of-the-art.&lt;/p&gt;
 
 
 &lt;video controls &gt;
-  &lt;source src=&#34;https://www.cvg.ethz.ch/research/SecureQuery/paper/PSpeciale2019ICCV_oral.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://web.archive.org/web/20201116224615if_/https://www.cvg.ethz.ch/research/SecureQuery/paper/PSpeciale2019ICCV_oral.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt; --&gt;
 </description>
     </item>
@@ -182,7 +194,7 @@ state-of-the-art.&lt;/p&gt;
 
 
 &lt;video controls &gt;
-  &lt;source src=&#34;https://www.cvg.ethz.ch/research/SecureLoc/paper/PSpeciale2019CVPR.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://web.archive.org/web/20210507141535if_/https://www.cvg.ethz.ch/research/SecureLoc/paper/PSpeciale2019CVPR.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 </description>
     </item>
@@ -260,21 +272,6 @@ state-of-the-art.&lt;/p&gt;
 
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
   &lt;iframe src=&#34;//www.youtube.com/embed/chYqoWHbgjY&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
-&lt;/div&gt;
-&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Indoor-Outdoor 3D Reconstruction Alignment</title>
-      <link>https://speciale.ar/publication/in-n-out/</link>
-      <pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/in-n-out/</guid>
-      <description>&lt;p&gt;&lt;h3&gt;Video&lt;/h3&gt;
-
-&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
-  &lt;iframe src=&#34;//www.youtube.com/embed/Gcig9f_Sp8c&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
 &lt;/div&gt;
 &lt;/p&gt;
 </description>
