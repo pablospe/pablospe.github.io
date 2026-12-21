@@ -1,33 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Luc V. Gool on </title>
-    <link>https://speciale.ar/authors/luc-v.-gool/</link>
-    <description>Recent content in Luc V. Gool on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/authors/luc-v.-gool/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Consensus Maximization for Semantic Region Correspondences</title>
-      <link>https://speciale.ar/publication/secon/</link>
-      <pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secon/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Consensus Maximization with Linear Matrix Inequality Constraints</title>
-      <link>https://speciale.ar/publication/conmax/</link>
-      <pubDate>Sat, 01 Jul 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/conmax/</guid>
-      <description>   </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Luc V. Gool | Pablo Speciale</title><link>https://speciale.ar/authors/luc-v.-gool/</link><atom:link href="https://speciale.ar/authors/luc-v.-gool/index.xml" rel="self" type="application/rss+xml"/><description>Luc V. Gool</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate><item><title>Consensus Maximization for Semantic Region Correspondences</title><link>https://speciale.ar/publication/secon/</link><pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secon/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/jlM6iIvAImA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Consensus Maximization with Linear Matrix Inequality Constraints</title><link>https://speciale.ar/publication/conmax/</link><pubDate>Sat, 01 Jul 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/conmax/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/yV1wXknpG1U?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>

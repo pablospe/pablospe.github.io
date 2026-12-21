@@ -1,476 +1,83 @@
-<!DOCTYPE html>
-<html lang="en-us">
-<head>
-
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="generator" content="Source Themes Academic 4.1.0">
-  <meta name="generator" content="Hugo 0.53" />
-
-  
-
-  
-  
-  
-  
-  
+<!doctype html><html lang=en-us dir=ltr data-wc-theme-default=light data-hbb-relurl=/><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=generator content="Hugo Blox Kit 0.12.0"><meta name=author content="Pablo Speciale"><meta name=description content="Personal website of Pablo Speciale, Oberassistent in the Robotics and Perception Group at the University of Zurich."><link rel=alternate hreflang=en-us href=https://speciale.ar/authors/torsten-sattler/><style>:root{--hb-primary-500-rgb:63 81 181;--color-primary-500:rgb(var(--hb-primary-500-rgb));--hb-primary-50-rgb:245 246 251;--color-primary-50:rgb(var(--hb-primary-50-rgb));--hb-primary-100-rgb:235 237 247;--color-primary-100:rgb(var(--hb-primary-100-rgb));--hb-primary-200-rgb:216 220 240;--color-primary-200:rgb(var(--hb-primary-200-rgb));--hb-primary-300-rgb:197 202 232;--color-primary-300:rgb(var(--hb-primary-300-rgb));--hb-primary-400-rgb:178 185 225;--color-primary-400:rgb(var(--hb-primary-400-rgb));--hb-primary-600-rgb:56 72 162;--color-primary-600:rgb(var(--hb-primary-600-rgb));--hb-primary-700-rgb:50 64 144;--color-primary-700:rgb(var(--hb-primary-700-rgb));--hb-primary-800-rgb:40 52 117;--color-primary-800:rgb(var(--hb-primary-800-rgb));--hb-primary-900-rgb:31 40 90;--color-primary-900:rgb(var(--hb-primary-900-rgb));--hb-primary-950-rgb:18 24 54;--color-primary-950:rgb(var(--hb-primary-950-rgb));--hb-secondary-500-rgb:32 156 238;--color-secondary-500:rgb(var(--hb-secondary-500-rgb));--hb-secondary-50-rgb:243 250 254;--color-secondary-50:rgb(var(--hb-secondary-50-rgb));--hb-secondary-100-rgb:232 245 253;--color-secondary-100:rgb(var(--hb-secondary-100-rgb));--hb-secondary-200-rgb:210 235 251;--color-secondary-200:rgb(var(--hb-secondary-200-rgb));--hb-secondary-300-rgb:188 225 249;--color-secondary-300:rgb(var(--hb-secondary-300-rgb));--hb-secondary-400-rgb:165 215 248;--color-secondary-400:rgb(var(--hb-secondary-400-rgb));--hb-secondary-600-rgb:28 140 214;--color-secondary-600:rgb(var(--hb-secondary-600-rgb));--hb-secondary-700-rgb:25 124 190;--color-secondary-700:rgb(var(--hb-secondary-700-rgb));--hb-secondary-800-rgb:20 101 154;--color-secondary-800:rgb(var(--hb-secondary-800-rgb));--hb-secondary-900-rgb:16 78 119;--color-secondary-900:rgb(var(--hb-secondary-900-rgb));--hb-secondary-950-rgb:9 46 71;--color-secondary-950:rgb(var(--hb-secondary-950-rgb));--hb-color-background:#ffffff;--hb-color-foreground:#2b2b2b;--hb-color-header-bg:#3f51b5;--hb-color-header-fg:#ffffff;--hb-color-footer-bg:#ffffff;--hb-color-footer-fg:#2b2b2b}.dark{--hb-primary-500-rgb:63 81 181;--color-primary-500:rgb(var(--hb-primary-500-rgb));--hb-primary-50-rgb:245 246 251;--color-primary-50:rgb(var(--hb-primary-50-rgb));--hb-primary-100-rgb:235 237 247;--color-primary-100:rgb(var(--hb-primary-100-rgb));--hb-primary-200-rgb:216 220 240;--color-primary-200:rgb(var(--hb-primary-200-rgb));--hb-primary-300-rgb:197 202 232;--color-primary-300:rgb(var(--hb-primary-300-rgb));--hb-primary-400-rgb:178 185 225;--color-primary-400:rgb(var(--hb-primary-400-rgb));--hb-primary-600-rgb:56 72 162;--color-primary-600:rgb(var(--hb-primary-600-rgb));--hb-primary-700-rgb:50 64 144;--color-primary-700:rgb(var(--hb-primary-700-rgb));--hb-primary-800-rgb:40 52 117;--color-primary-800:rgb(var(--hb-primary-800-rgb));--hb-primary-900-rgb:31 40 90;--color-primary-900:rgb(var(--hb-primary-900-rgb));--hb-primary-950-rgb:18 24 54;--color-primary-950:rgb(var(--hb-primary-950-rgb));--hb-secondary-500-rgb:32 156 238;--color-secondary-500:rgb(var(--hb-secondary-500-rgb));--hb-secondary-50-rgb:243 250 254;--color-secondary-50:rgb(var(--hb-secondary-50-rgb));--hb-secondary-100-rgb:232 245 253;--color-secondary-100:rgb(var(--hb-secondary-100-rgb));--hb-secondary-200-rgb:210 235 251;--color-secondary-200:rgb(var(--hb-secondary-200-rgb));--hb-secondary-300-rgb:188 225 249;--color-secondary-300:rgb(var(--hb-secondary-300-rgb));--hb-secondary-400-rgb:165 215 248;--color-secondary-400:rgb(var(--hb-secondary-400-rgb));--hb-secondary-600-rgb:28 140 214;--color-secondary-600:rgb(var(--hb-secondary-600-rgb));--hb-secondary-700-rgb:25 124 190;--color-secondary-700:rgb(var(--hb-secondary-700-rgb));--hb-secondary-800-rgb:20 101 154;--color-secondary-800:rgb(var(--hb-secondary-800-rgb));--hb-secondary-900-rgb:16 78 119;--color-secondary-900:rgb(var(--hb-secondary-900-rgb));--hb-secondary-950-rgb:9 46 71;--color-secondary-950:rgb(var(--hb-secondary-950-rgb));--hb-color-background:#ffffff;--hb-color-foreground:#2b2b2b;--hb-color-header-bg:#3f51b5;--hb-color-header-fg:#ffffff;--hb-color-footer-bg:#ffffff;--hb-color-footer-fg:#2b2b2b}</style>
     
-    
-    
+
+  
   
   
 
-  <meta name="author" content="Pablo Speciale">
-
   
+  
+
   
   
     
   
-  <meta name="description" content="Oberassistent">
-
-  
-  <link rel="alternate" hreflang="en-us" href="https://speciale.ar/authors/torsten-sattler/">
-
-  
-
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-  
-  
-  <meta name="theme-color" content="#3f51b5">
-  
-
-  
-  
-  
   
     
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha256-eSi1q2PG6J7g7ib17yAaWMcrr5GrtohYChqibrV7PBE=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha256-ygkqlh3CYSUri3LhQxzdcm0n1EQvH2Y+U5S2idbLtxs=" crossorigin="anonymous">
+  
+    
+  
+    
+  
+    
+  
 
-    
-    
+  
+  
+
+  
+  
+  
     
       
-    
-    
-      
-      
-        
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/github.min.css" crossorigin="anonymous" title="hl-light">
-          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" disabled>
-        
+        <link rel="stylesheet" href="/css/_entry.b4b8e6a283c400963591d4a23e95eaf74763d5407473d7385362a2c6e6ebe145.css" integrity="sha256-tLjmooPEAJY1kdSiPpXq90dj1UB0c9c4U2Kixubr4UU=" crossorigin="anonymous">
       
     
-
-    
-
-    
-
   
 
-  
-  
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Montserrat:400,700|Roboto:400,400italic,700|Roboto+Mono">
-  
-
-  <link rel="stylesheet" href="/styles.css">
-  
 
   
-  
-  
-
-  
-  <link rel="alternate" href="https://speciale.ar/authors/torsten-sattler/index.xml" type="application/rss+xml" title="">
-  <link rel="feed" href="https://speciale.ar/authors/torsten-sattler/index.xml" type="application/rss+xml" title="">
-  
-
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="icon" type="image/png" href="/img/icon.png">
-  <link rel="apple-touch-icon" type="image/png" href="/img/icon-192.png">
-
-  <link rel="canonical" href="https://speciale.ar/authors/torsten-sattler/">
-
-  
-  
-  
-  
-    
-    
-  
-  <meta property="twitter:card" content="summary">
-  
-  <meta property="og:site_name" content="">
-  <meta property="og:url" content="https://speciale.ar/authors/torsten-sattler/">
-  <meta property="og:title" content="Torsten Sattler | ">
-  <meta property="og:description" content="Oberassistent"><meta property="og:image" content="https://speciale.ar/img/icon-192.png">
-  <meta property="og:locale" content="en-us">
-  
-  <meta property="og:updated_time" content="2026-11-01T00:00:00&#43;00:00">
-  
-
-  
-
-  
-
-  <title>
-    
-      Torsten Sattler
-    
-  </title>
-
-</head>
-<body id="top" data-spy="scroll" data-target="#TableOfContents" data-offset="71" >
-  <aside class="search-results" id="search">
-  <div class="container">
-    <section class="search-header">
-
-      <div class="row no-gutters justify-content-between mb-3">
-        <div class="col-6">
-          <h1>Search</h1>
-        </div>
-        <div class="col-6 col-search-close">
-          <a class="js-search" href="#"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
-        </div>
-      </div>
-
-      <div id="search-box">
-        
-        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
-        autocomplete="off" autocorrect="off" role="textbox" spellcheck="false" type="search">
-        
-      </div>
-
-    </section>
-    <section class="section-search-results">
-
-      <div id="search-hits">
-        
-      </div>
-
-    </section>
-  </div>
-</aside>
-
-
-<nav class="navbar navbar-light fixed-top navbar-expand-lg py-0" id="navbar-main">
-  <div class="container">
-
-    
-      <a class="navbar-brand" href="/"></a>
-      
-      <button type="button" class="navbar-toggler" data-toggle="collapse"
-              data-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
-        <span><i class="fas fa-bars"></i></span>
-      </button>
-      
-
-    
-    <div class="collapse navbar-collapse" id="navbar">
-
-      
-      
-      <ul class="navbar-nav mr-auto">
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        <li class="nav-item">
-          <a class="nav-link" href="/#about">
-            
-            <span>Home</span>
-            
-          </a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        <li class="nav-item">
-          <a class="nav-link" href="/#experience">
-            
-            <span>Work Experience</span>
-            
-          </a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        <li class="nav-item">
-          <a class="nav-link" href="/#projects">
-            
-            <span>Projects</span>
-            
-          </a>
-        </li>
-
-        
-        
-
-        
-
-        
-        
-        
-          
-        
-
-        <li class="nav-item">
-          <a class="nav-link" href="/#publications">
-            
-            <span>Publications</span>
-            
-          </a>
-        </li>
-
-        
-        
-
-      
-      </ul>
-      <ul class="navbar-nav ml-auto">
-      
-
-        
-
-        
-        <li class="nav-item">
-          <a class="nav-link js-search" href="#"><i class="fas fa-search" aria-hidden="true"></i></a>
-        </li>
-        
-
-        
-
-        
-
-      </ul>
-
-    </div>
-  </div>
-</nav>
-
-
-
-
-<div class="universal-wrapper pt-3">
-  <h1 itemprop="name">Torsten Sattler</h1>
-</div>
-
-
-<section id="about" class="pt-5">
-  <div class="container">
-    
-    
-    
-    
-
-    
-    
-    
-    <div class="article-widget">
-      <div class="hr-light"></div>
-      <h3>Latest</h3>
-      <ul>
-        
-        <li>
-          <a href="/publication/descover/">DescOver: Descriptor Overlap Leaks the Image</a>
-        </li>
-        
-        <li>
-          <a href="/publication/in-n-out/">Indoor-Outdoor 3D Reconstruction Alignment</a>
-        </li>
-        
-      </ul>
-    </div>
-  </div>
-  
-</section>
-
-
-<div class="container">
-  <footer class="site-footer">
-  
-
-  <p class="powered-by">
-    
-
-
-
-    
-    <span class="float-right" aria-hidden="true">
-      <a href="#" id="back_to_top">
-        <span class="button_icon">
-          <i class="fas fa-chevron-up fa-2x"></i>
-        </span>
-      </a>
-    </span>
-    
-  </p>
-</footer>
-
-</div>
-
-
-<div id="modal" class="modal fade" role="dialog">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title">Cite</h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <pre><code class="tex hljs"></code></pre>
-      </div>
-      <div class="modal-footer">
-        <a class="btn btn-outline-primary my-1 js-copy-cite" href="#" target="_blank">
-          <i class="fas fa-copy"></i> Copy
-        </a>
-        <a class="btn btn-outline-primary my-1 js-download-cite" href="#" target="_blank">
-          <i class="fas fa-download"></i> Download
-        </a>
-        <div id="modal-error"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-    
-
-    
-    
-
-    
-    
-    
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js" integrity="sha512-+NqPlbbtM1QqiK8ZAo4Yrj2c4lNQoGv8P79DPtKzj++l5jnN39rHA/xsqn8zE9l0uSoxaCdrOgFs6yjyfbBxSg==" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.4/imagesloaded.pkgd.min.js" integrity="sha256-lqvxZrPLtfffUl2G/e7szqSvPBILGbwmsGE1MKlOi0Q=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha256-VsEqElsCHSGmnmHXGQzvoWjWwoznFSZc6hs7ARLRacQ=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha256-CBrpuqrMhXwcLLUd5tvQ4euBHCdh7wGlDfNz8vbu/iI=" crossorigin="anonymous"></script>
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.js" integrity="sha256-X5PoE3KU5l+JcX+w09p/wHl9AzK333C4hJ2I9S5mD4M=" crossorigin="anonymous"></script>
-
-      
-        
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/highlight.min.js" integrity="sha256-/BfiIkHlHoVihZdc6TFuj7MmJ0TWcWsMXkeDFwhi0zw=" crossorigin="anonymous"></script>
-        
-      
-
-      
-      
-    
-
-    
-    
-
-    
-    
-    
-
-    
-    
-    <script>hljs.initHighlightingOnLoad();</script>
-    
-
-    
-    
-    <script>
-      const search_index_filename = "/index.json";
-      const i18n = {
-        'placeholder': "Search...",
-        'results': "results found",
-        'no_results': "No results found"
-      };
-      const content_type = {
-        'post': "Posts",
-        'project': "Projects",
-        'publication' : "Publications",
-        'talk' : "Talks"
-        };
-    </script>
-    
-
-    
-    
-
-    
-    
-    <script id="search-hit-fuse-template" type="text/x-template">
-      <div class="search-hit" id="summary-{{key}}">
-      <div class="search-hit-content">
-        <div class="search-hit-name">
-          <a href="{{relpermalink}}">{{title}}</a>
-          <div class="article-metadata search-hit-type">{{type}}</div>
-          <p class="search-hit-description">{{snippet}}</p>
-        </div>
-      </div>
-      </div>
-    </script>
-    
-
-    
-    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/3.2.1/fuse.min.js" integrity="sha256-VzgmKYmhsGNNN4Ph1kMW+BjoYJM2jV5i4IlFoeZA9XI=" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/jquery.mark.min.js" integrity="sha256-4HLtjeVgH0eIB3aZ9mLYF6E8oU5chNdjU6p6rrXpl9U=" crossorigin="anonymous"></script>
-    
-
-    
-    
-
-    
-    
-    
-    
-    
-    
-    
-      
-    
-    
-    
-    
-    <script src="/js/academic.min.d7381f2d79e6271d4da28f474f49096c.js"></script>
-
-  </body>
-</html>
-
+<link href=/css/custom.min.187ff75b1a220604574a5d5125ae2fced81a002de944a333f0ba89d95b820458.css rel=stylesheet><script src=/js/hb-head.min.e9ff67ddf77122b225756bf5a926e24420bea2586199fddcb3b1813a009f4ee5.js integrity="sha256-6f9n3fdxIrIldWv1qSbiRCC+olhhmf3cs7GBOgCfTuU=" crossorigin=anonymous></script><link rel=alternate href=/authors/torsten-sattler/index.xml type=application/rss+xml title="Pablo Speciale"><link rel=icon type=image/png href=/media/icon_hu_f6252a2e442ad478.png><link rel=apple-touch-icon type=image/png href=/media/icon_hu_3c3170b26c2d85aa.png><link rel=canonical href=https://speciale.ar/authors/torsten-sattler/><meta property="twitter:card" content="summary_large_image"><meta property="og:site_name" content="Pablo Speciale"><meta property="og:url" content="https://speciale.ar/authors/torsten-sattler/"><meta property="og:title" content="Torsten Sattler | Pablo Speciale"><meta property="og:description" content="Personal website of Pablo Speciale, Oberassistent in the Robotics and Perception Group at the University of Zurich."><meta property="og:locale" content="en-us"><meta property="og:updated_time" content="2026-11-01T00:00:00+00:00"><script type=application/ld+json>{"@context":"https://schema.org","@id":"https://speciale.ar/authors/torsten-sattler/","@type":"CollectionPage","dateModified":"2026-11-01T00:00:00Z","description":"Personal website of Pablo Speciale, Oberassistent in the Robotics and Perception Group at the University of Zurich.","inLanguage":"en-us","isPartOf":{"@id":"https://speciale.ar/","@type":"WebSite","name":"Pablo Speciale","url":"https://speciale.ar/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://speciale.ar/publication/descover/","@type":"WebPage","name":"DescOver: Descriptor Overlap Leaks the Image","url":"https://speciale.ar/publication/descover/"},"position":1},{"@type":"ListItem","item":{"@id":"https://speciale.ar/publication/in-n-out/","@type":"WebPage","name":"Indoor-Outdoor 3D Reconstruction Alignment","url":"https://speciale.ar/publication/in-n-out/"},"position":2}],"itemListOrder":"Descending","numberOfItems":2},"name":"Torsten Sattler","url":"https://speciale.ar/authors/torsten-sattler/"}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":{"@id":"https://speciale.ar/","name":"Pablo Speciale"},"name":"Pablo Speciale","position":1},{"@type":"ListItem","item":{"@id":"https://speciale.ar/authors/","name":"Authors"},"name":"Authors","position":2},{"@type":"ListItem","item":{"@id":"https://speciale.ar/authors/torsten-sattler/","name":"Torsten Sattler"},"name":"Torsten Sattler","position":3}]}</script><title>Torsten Sattler | Pablo Speciale</title><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;family=Roboto:wght@100..900&amp;family=Roboto+Mono:wght@400&amp;display=swap" rel=stylesheet><style>:root{--hb-font-heading:'Montserrat',ui-sans-serif,system-ui,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji';--hb-font-body:'Roboto',ui-sans-serif,system-ui,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji';--hb-font-code:'Roboto Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;--hb-font-nav:'Montserrat',ui-sans-serif,system-ui,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji';--hb-font-weight-heading:400;--hb-font-weight-body:400;--hb-font-weight-body-bold:700;--hb-font-leading-heading:1.25;--hb-font-leading-body:1.65;--hb-font-leading-code:1.5;--hb-font-tracking-heading:0;--hb-font-tracking-body:0;--hb-font-tracking-caps:0.05em;--hb-font-size-base:1rem;--hb-font-size-sm:0.875rem;--hb-font-size-lg:1.125rem;--hb-font-family-sans:'Roboto',ui-sans-serif,system-ui,sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji'}</style><style>:root{--hb-radius:0.25rem;--hb-spacing-base:1rem;--hb-spacing-section:4rem}</style><script defer src=/js/hugo-blox-en.min.50bf5376bbbd2aea9b2e03e195eeee2f0afad8e84589a94b0ee493111b4be271.js integrity="sha256-UL9Tdru9KuqbLgPhle7uLwr62OhFialLDuSTERtL4nE="></script><script>console.log("✓ Alpine.js loading on demand")</script><script src=/dist/lib/alpinejs/cdn.min.e041f1b639d1e6b2fc2736d8d7638a409afcd444a6ec90446f8f4e44fa36f406.js integrity="sha256-4EHxtjnR5rL8JzbY12OKQJr81ESm7JBEb49ORPo29AY=" defer></script><script defer src=/js/hb-search.min.135366008264b9d452ff89aad28374bc7e4b40d2c047098318511786419873b0.js integrity="sha256-E1NmAIJkudRS/4mq0oN0vH5LQNLARwmDGFEXhkGYc7A="></script></head><body class="bg-[var(--hb-color-background)] text-[var(--hb-color-foreground)] page-wrapper" id=top><div id=page-bg></div><div class="page-header sticky top-0 z-30"><header id=site-header class=header><nav class="navbar px-3 flex justify-start"><div class="order-0 h-full"><a class=navbar-brand href=/ title="Pablo Speciale"></a></div><input id=nav-toggle type=checkbox class=hidden>
+<label for=nav-toggle class="order-3 cursor-pointer flex items-center lg:hidden text-[var(--hb-color-header-fg)] lg:order-1"><svg id="show-button" class="h-6 fill-current block" viewBox="0 0 20 20"><title>Open Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0V0z"/></svg>
+<svg id="hide-button" class="h-6 fill-current hidden" viewBox="0 0 20 20"><title>Close Menu</title><polygon points="11 9 22 9 22 11 11 11 11 22 9 22 9 11 -2 11 -2 9 9 9 9 -2 11 -2" transform="rotate(45 10 10)"/></svg></label><ul id=nav-menu class="navbar-nav order-3 hidden lg:flex w-full pb-6 lg:order-1 lg:w-auto lg:space-x-2 lg:pb-0 xl:space-x-8 justify-start
+mr-auto ml-6"><li class=nav-item><a class=nav-link href=/#about>Home</a></li><li class=nav-item><a class=nav-link href=/#experience>Work Experience</a></li><li class=nav-item><a class=nav-link href=/#projects>Projects</a></li><li class=nav-item><a class=nav-link href=/#publications>Publications</a></li></ul><div class="order-1 ml-auto flex items-center md:order-2 lg:ml-0"><button aria-label="toggle search" class="inline-block px-3 text-xl text-[var(--hb-color-header-fg)] hover:text-primary-500 cursor-pointer" data-search-toggle>
+<svg height="16" width="16" viewBox="0 0 512 512" fill="currentColor"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8.0 45.3s-32.8 12.5-45.3.0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9.0 208S93.1.0 208 0 416 93.1 416 208zM208 352a144 144 0 100-288 144 144 0 100 288z"/></svg></button></div></nav></header><div x-data=searchModal() x-show=$store.search.open @keydown.escape.window="$store.search.open = false" @keydown.cmd.k.window.prevent="$store.search.open = !$store.search.open" @keydown.ctrl.k.window.prevent="$store.search.open = !$store.search.open" x-cloak class="fixed inset-0 z-[100] bg-black/50 backdrop-blur-sm" style=display:none><div class="absolute inset-0" @click="$store.search.open = false"></div><div class="relative mx-auto mt-[10vh] max-w-3xl" x-show=$store.search.open x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 translate-y-4 scale-95" x-transition:enter-end="opacity-100 translate-y-0 scale-100" x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0 scale-100" x-transition:leave-end="opacity-0 translate-y-4 scale-95"><div class="mx-4 overflow-hidden rounded-2xl bg-white dark:bg-gray-900 shadow-2xl ring-1 ring-gray-900/10 dark:ring-white/10"><div class="border-b border-gray-200 dark:border-gray-800"><div class="flex items-center gap-3 px-4 py-3"><svg class="h-5 w-5 flex-shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5A7 7 0 113 10a7 7 0 0114 0z"/></svg>
+<input x-ref=searchInput x-model=query @input="loading = query.trim() !== ''" @input.debounce.300ms=search() type=text placeholder="Search for answers..." class="flex-1 bg-transparent text-lg outline-none text-gray-900 dark:text-gray-100 placeholder-gray-400" autocomplete=off autofocus><div x-show=loading class=flex-shrink-0><svg class="animate-spin h-5 w-5 text-primary-600" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373.0.0 5.373.0 12h4zm2 5.291A7.962 7.962.0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg></div><kbd class="hidden sm:block flex-shrink-0 rounded bg-gray-100 px-2 py-1 text-xs font-semibold text-gray-600 dark:bg-gray-800 dark:text-gray-400">ESC</kbd>
+<button @click="$store.search.open = false" class="flex-shrink-0 rounded-lg p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800 dark:hover:text-gray-300 cursor-pointer">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"/></svg></button></div><div x-show="query && availableFilters.length > 0" x-transition class="border-t border-gray-100 dark:border-gray-800 px-4 py-2"><div class="flex flex-wrap gap-2"><button @click="activeFilter = null; search()" :class="activeFilter === null ? 'bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300' : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400'" class="rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer">
+All Results
+</button>
+<template x-for="filter in availableFilters" :key=filter.filterKey><button @click="activeFilter = filter.filterKey; search()" :class="activeFilter === filter.filterKey ? 'bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300' : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-400'" class="rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer" x-text="filter.label + ' (' + filter.count + ')'"></button></template></div></div></div><div class="max-h-[60vh] overflow-y-auto"><div x-show="!query && results.length === 0" class=p-6></div><div x-show="query && results.length > 0" class="divide-y divide-gray-200 dark:divide-gray-800"><template x-for="(result, index) in results" :key=result.id><a :href=result.url @mouseenter="selectedIndex = index" @click="$store.search.open = false" :class="selectedIndex === index ? 'bg-primary-50 dark:bg-primary-900/20 border-l-2 border-primary-600' : ''" class="block px-6 py-4 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group search-result"><div class="flex items-center gap-2 mb-2 flex-wrap"><span x-show="result.filters && result.filters.type" :class="{
+                    'bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300': result.filters.type && result.filters.type[0] === 'questions',
+                    'bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300': result.filters.type && result.filters.type[0] === 'faq',
+                    'bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-300': result.filters.type && result.filters.type[0] === 'docs'
+                  }" class="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium" x-text="result.filters.type ? (typeLabels[result.filters.type[0]] || result.filters.type[0]) : ''"></span>
+<span x-show="result.filters && result.filters.category" class="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-300" x-text="result.filters.category ? result.filters.category[0] : ''"></span>
+<span x-show="result.filters && result.filters.difficulty" class="inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-300" x-text="result.filters.difficulty ? result.filters.difficulty[0] : ''"></span></div><h3 class="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors mb-2" x-html="result.meta.title || 'Untitled'"></h3><p class="text-sm text-gray-600 dark:text-gray-400 line-clamp-2" x-html=result.excerpt></p></a></template></div><div x-show="query && loading" class="px-6 py-16 text-center"><div class="inline-flex items-center gap-3"><svg class="animate-spin h-8 w-8 text-primary-600" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373.0.0 5.373.0 12h4zm2 5.291A7.962 7.962.0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg><div class=text-left><p class="text-lg font-medium text-gray-900 dark:text-white">Searching...</p><p class="text-sm text-gray-500 dark:text-gray-400" x-text="'Finding results for &#34;' + query + '&#34;'"></p></div></div></div><div x-show="query && results.length === 0 && !loading && hasSearched" class="px-6 py-12 text-center"><svg class="mx-auto h-12 w-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656.0M9 10h.01M15 10h.01M21 12A9 9 0 113 12a9 9 0 0118 0z"/></svg><h3 class="mt-4 text-lg font-semibold text-gray-900 dark:text-white">No results found</h3><p class="mt-2 text-gray-600 dark:text-gray-400" x-text="'No results for &#34;' + query + '&#34;'"></p><button @click="query = ''; $refs.searchInput.focus()" class="mt-4 text-primary-600 hover:text-primary-700 dark:text-primary-400 dark:hover:text-primary-300 font-medium">
+Clear search</button></div></div><div class="border-t border-gray-200 dark:border-gray-800 px-4 py-3 bg-gray-50 dark:bg-gray-900/50"><div class="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400"><div class="flex items-center gap-3"><span class="flex items-center gap-1"><kbd class="rounded bg-white dark:bg-gray-800 px-1.5 py-0.5 font-mono text-[10px] font-semibold border border-gray-300 dark:border-gray-700">↑↓</kbd>
+Navigate
+</span><span class="flex items-center gap-1"><kbd class="rounded bg-white dark:bg-gray-800 px-1.5 py-0.5 font-mono text-[10px] font-semibold border border-gray-300 dark:border-gray-700">↵</kbd>
+Select
+</span><span x-show="availableFilters.length > 0" class="flex items-center gap-1"><svg class="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"/></svg>
+<span x-text="availableFilters.length + ' filters'"></span></span></div><a href=https://hugoblox.com target=_blank rel=noopener class="flex items-center gap-1 hover:text-primary-600 dark:hover:text-primary-400 transition-colors"><svg class="h-3 w-3" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+Powered by Hugo Blox</a></div></div></div></div></div><script>function searchModal(){return{query:"",results:[],loading:!1,hasSearched:!1,selectedIndex:-1,activeFilter:null,availableFilters:[],allFilters:[],trendingSearches:'["Search term 1","Search term 2"]',pagefind:null,pagefindModulePath:window.hbb?.assetPaths?.pagefind??"/pagefind/pagefind.js",typeLabels:{questions:'"Questions"',faq:'"FAQ"',docs:'"Documentation"'},async init(){try{this.pagefind=await import(this.pagefindModulePath),await this.pagefind.init(),console.log("✓ Pagefind initialized"),await this.loadFilters()}catch(e){console.error("Failed to initialize Pagefind:",e)}this.$watch("$store.search.open",e=>{e?(this.$nextTick(()=>this.$refs.searchInput?.focus()),document.body.style.overflow="hidden"):(document.body.style.overflow="",this.query="",this.results=[],this.selectedIndex=-1,this.hasSearched=!1)}),window.addEventListener("keydown",e=>{if(!this.$store.search.open||this.results.length===0)return;if(e.key==="ArrowDown")e.preventDefault(),this.selectedIndex=this.selectedIndex<this.results.length-1?this.selectedIndex+1:0,this.scrollToSelected();else if(e.key==="ArrowUp")e.preventDefault(),this.selectedIndex=this.selectedIndex>0?this.selectedIndex-1:this.results.length-1,this.scrollToSelected();else if(e.key==="Enter"&&this.selectedIndex>=0){e.preventDefault();const t=this.results[this.selectedIndex];t&&(window.location.href=t.url,this.$store.search.open=!1)}})},scrollToSelected(){this.$nextTick(()=>{const e=document.querySelector(".search-result:nth-child("+(this.selectedIndex+1)+")");e&&e.scrollIntoView({block:"nearest",behavior:"smooth"})})},buildFilters(e){const t=[];return e?.type&&Object.entries(e.type).forEach(([e,n])=>{t.push({category:"type",value:e,label:this.typeLabels[e]||e.charAt(0).toUpperCase()+e.slice(1),count:n,filterKey:`type:${e}`})}),e?.category&&Object.entries(e.category).forEach(([e,n])=>{t.push({category:"category",value:e,label:e,count:n,filterKey:`category:${e}`})}),e?.difficulty&&Object.entries(e.difficulty).forEach(([e,n])=>{t.push({category:"difficulty",value:e,label:e,count:n,filterKey:`difficulty:${e}`})}),t},mergeFilterCounts(e){return this.allFilters.length?this.allFilters.map(t=>{const n=e?.[t.category]?.[t.value];return{...t,count:typeof n=="number"?n:0}}):[]},async search(){if(!this.query.trim()){this.results=[],this.hasSearched=!1;return}this.loading=!0,this.hasSearched=!1;try{const t={};if(this.activeFilter){const[e,n]=this.activeFilter.split(":");t.filters={[e]:n}}const e=await this.pagefind.search(this.query,t);console.log("Search results:",e),console.log("Search filters:",e.filters),this.results=await Promise.all(e.results.slice(0,10).map(async e=>{const t=await e.data();return console.log("Result data:",t),{id:t.url,url:t.url,meta:t.meta,excerpt:t.excerpt,filters:t.filters||{}}}));const n=e.totalFilters||e.filters||{};this.allFilters.length?this.availableFilters=this.mergeFilterCounts(n):this.availableFilters=this.buildFilters(n),console.log("Final availableFilters array:",this.availableFilters),this.results.length>0&&(this.selectedIndex=0)}catch(e){console.error("Search error:",e),this.results=[]}finally{this.loading=!1,this.hasSearched=!0}},async loadFilters(){try{const e=await this.pagefind.filters();console.log("Available Pagefind filters:",e);const t=this.buildFilters(e);this.allFilters=t,this.availableFilters=t,console.log("Processed filters:",this.availableFilters)}catch(e){console.error("Failed to load filters:",e)}}}}document.addEventListener("alpine:init",()=>{Alpine.store("search",{open:!1})})</script><style>[x-cloak]{display:none!important}</style></div><div class="page-body my-10"><div class="site-article pub-list" data-pagefind-ignore><h1>Torsten Sattler</h1><div class=pub-row data-type=article data-year=2026><div><h3><a href=/publication/descover/>DescOver: Descriptor Overlap Leaks the Image</a></h3><div class=pub-authors><a href=/authors/simona-kocour/>Simona Kocour</a>, <a href=/authors/torsten-sattler/>Torsten Sattler</a>, <a href=/authors/zuzana-kukelova/>Zuzana Kukelova</a>, <a href=/authors/marc-pollefeys/>Marc Pollefeys</a>, <a href=/authors/pablo-speciale/><u>Pablo Speciale</u></a></div><div class=pub-venue>arXiv 2026</div><div class=pub-links><a class="hb-attachment-link hb-attachment-link-small" href=https://arxiv.org/abs/2611.39084 target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.5 14.25v-2.625A3.375 3.375.0 0016.125 8.25h-1.5A1.125 1.125.0 0113.5 7.125v-1.5A3.375 3.375.0 0010.125 2.25H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621.0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621.0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9"/></svg>
+Preprint
+</a><a class="hb-attachment-link hb-attachment-link-small" href=https://arxiv.org/pdf/2611.39084 target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.5 14.25v-2.625A3.375 3.375.0 0016.125 8.25h-1.5A1.125 1.125.0 0113.5 7.125v-1.5A3.375 3.375.0 0010.125 2.25H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621.0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621.0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9"/></svg>
+PDF
+</a><a class="hb-attachment-link hb-attachment-link-small" href=https://spatial-intelligence-group.github.io/descover/ target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5.0 011.242 7.244l-4.5 4.5a4.5 4.5.0 01-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5.0 00-6.364-6.364l-4.5 4.5a4.5 4.5.0 001.242 7.244"/></svg>
+Project
+</a><a class="hb-attachment-link hb-attachment-link-small" href="https://www.youtube.com/watch?v=0nGUmpXrzXg" target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m15.75 10.5 4.72-4.72a.75.75.0 011.28.53v11.38a.75.75.0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25.0 002.25-2.25v-9A2.25 2.25.0 0013.5 5.25h-9A2.25 2.25.0 002.25 7.5v9a2.25 2.25.0 002.25 2.25"/></svg>
+Video
+</a><button class="hb-attachment-link hb-attachment-link-small js-cite-clipboard cursor-pointer" type=button data-filename=/publication/descover/cite.bib>
+<svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75A1.125 1.125.0 013.75 20.625V7.875c0-.621.504-1.125 1.125-1.125H6.75a9 9 0 011.5.124m7.5 10.376h3.375c.621.0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9 9 0 00-1.5-.124H9.375c-.621.0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375A1.125 1.125.0 018.25 16.125v-9.25m12 6.625v-1.875A3.375 3.375.0 0016.875 8.25h-1.5A1.125 1.125.0 0114.25 7.125v-1.5A3.375 3.375.0 0010.875 2.25H9.75"/></svg>
+<span>Cite</span></button></div></div><a href=/publication/descover/ tabindex=-1 aria-hidden=true><img src=/publication/descover/featured_hu_dd8d5e886a749ccf.webp width=300 height=88 alt loading=lazy></a></div><div class=pub-row data-type=paper-conference data-year=2016><div><h3><a href=/publication/in-n-out/>Indoor-Outdoor 3D Reconstruction Alignment</a></h3><div class=pub-authors><a href=/authors/andrea-cohen/>Andrea Cohen</a>, <a href=/authors/johannes-l.-sch%C3%B6nberger/>Johannes L. Schönberger</a>, <a href=/authors/pablo-speciale/><u>Pablo Speciale</u></a>, <a href=/authors/torsten-sattler/>Torsten Sattler</a>, <a href=/authors/jan-michael-frahm/>Jan-Michael Frahm</a>, <a href=/authors/marc-pollefeys/>Marc Pollefeys</a></div><div class=pub-venue>ECCV 2016</div><div class=pub-links><a class="hb-attachment-link hb-attachment-link-small" href=https://www.microsoft.com/en-us/research/uploads/prod/2019/09/cohenSchoenb-2016.pdf target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.5 14.25v-2.625A3.375 3.375.0 0016.125 8.25h-1.5A1.125 1.125.0 0113.5 7.125v-1.5A3.375 3.375.0 0010.125 2.25H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621.0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621.0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9"/></svg>
+PDF
+</a><a class="hb-attachment-link hb-attachment-link-small" href="https://www.youtube.com/watch?v=Gcig9f_Sp8c" target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m15.75 10.5 4.72-4.72a.75.75.0 011.28.53v11.38a.75.75.0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25.0 002.25-2.25v-9A2.25 2.25.0 0013.5 5.25h-9A2.25 2.25.0 002.25 7.5v9a2.25 2.25.0 002.25 2.25"/></svg>
+Video
+</a><button class="hb-attachment-link hb-attachment-link-small js-cite-clipboard cursor-pointer" type=button data-filename=/publication/in-n-out/cite.bib>
+<svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75A1.125 1.125.0 013.75 20.625V7.875c0-.621.504-1.125 1.125-1.125H6.75a9 9 0 011.5.124m7.5 10.376h3.375c.621.0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9 9 0 00-1.5-.124H9.375c-.621.0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375A1.125 1.125.0 018.25 16.125v-9.25m12 6.625v-1.875A3.375 3.375.0 0016.875 8.25h-1.5A1.125 1.125.0 0114.25 7.125v-1.5A3.375 3.375.0 0010.875 2.25H9.75"/></svg>
+<span>Cite</span>
+</button>
+<a class="hb-attachment-link hb-attachment-link-small" href=https://doi.org/10.1007/978-3-319-46487-9_18 target=_blank rel=noopener><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5.0 011.242 7.244l-4.5 4.5a4.5 4.5.0 01-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5.0 00-6.364-6.364l-4.5 4.5a4.5 4.5.0 001.242 7.244"/></svg>
+DOI</a></div></div><a href=/publication/in-n-out/ tabindex=-1 aria-hidden=true><img src=/publication/in-n-out/featured_hu_c09686790c81f623.webp width=300 height=223 alt loading=lazy></a></div></div></div><div class=page-footer><footer class="container mx-auto flex flex-col justify-items-center text-sm leading-6 mt-24 mb-4"></footer></div><div id=hb-notification-container class="fixed top-20 right-4 z-[9999] pointer-events-none" aria-live=polite aria-atomic=true></div><dialog id=cite-dialog class=cite-dialog aria-labelledby=cite-title><div class=cite-header><h5 id=cite-title>Cite</h5><button type=button class=cite-close aria-label=Close>&#215;</button></div><pre tabindex=0><code></code></pre><div class=cite-footer><button type=button class="cite-btn cite-copy"><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75A1.125 1.125.0 013.75 20.625V7.875c0-.621.504-1.125 1.125-1.125H6.75a9 9 0 011.5.124m7.5 10.376h3.375c.621.0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9 9 0 00-1.5-.124H9.375c-.621.0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375A1.125 1.125.0 018.25 16.125v-9.25m12 6.625v-1.875A3.375 3.375.0 0016.875 8.25h-1.5A1.125 1.125.0 0114.25 7.125v-1.5A3.375 3.375.0 0010.875 2.25H9.75"/></svg> <span>Copy</span></button>
+<a class="cite-btn cite-download" href=# download><svg style="height:1em" class="inline-block" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 16.5v2.25A2.25 2.25.0 005.25 21h13.5A2.25 2.25.0 0021 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg> Download</a></div></dialog><script>(()=>{const e=document.getElementById("cite-dialog"),t=e.querySelector("code"),n=e.querySelector(".cite-copy"),s=n.querySelector("span"),o=e.querySelector(".cite-download");document.addEventListener("click",async n=>{const a=n.target.closest(".js-cite-clipboard");if(!a)return;n.preventDefault(),n.stopImmediatePropagation();const r=a.dataset.filename;let i;try{const e=await fetch(r);if(!e.ok)throw new Error(e.status);i=(await e.text()).trim()}catch{i="Could not load the citation."}t.textContent=i,s.textContent="Copy",o.href=r,e.open||e.showModal()},!0),n.addEventListener("click",async()=>{let e=!0;try{await navigator.clipboard.writeText(t.textContent)}catch{getSelection().selectAllChildren(t),e=document.execCommand("copy")}s.textContent=e?"Copied":"Press Ctrl+C"}),e.addEventListener("click",t=>{(t.target===e||t.target.closest(".cite-close"))&&e.close()})})()</script></body></html>

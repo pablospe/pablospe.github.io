@@ -1,24 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Hayko Riemenschneider on </title>
-    <link>https://speciale.ar/authors/hayko-riemenschneider/</link>
-    <description>Recent content in Hayko Riemenschneider on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/authors/hayko-riemenschneider/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Consensus Maximization for Semantic Region Correspondences</title>
-      <link>https://speciale.ar/publication/secon/</link>
-      <pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secon/</guid>
-      <description>Video   </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hayko Riemenschneider | Pablo Speciale</title><link>https://speciale.ar/authors/hayko-riemenschneider/</link><atom:link href="https://speciale.ar/authors/hayko-riemenschneider/index.xml" rel="self" type="application/rss+xml"/><description>Hayko Riemenschneider</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate><item><title>Consensus Maximization for Semantic Region Correspondences</title><link>https://speciale.ar/publication/secon/</link><pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secon/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/jlM6iIvAImA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>

@@ -1,33 +1,8 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Sudipta N. Sinha on </title>
-    <link>https://speciale.ar/authors/sudipta-n.-sinha/</link>
-    <description>Recent content in Sudipta N. Sinha on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Mon, 01 Jul 2019 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/authors/sudipta-n.-sinha/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Privacy Preserving Image Queries for Camera Localization</title>
-      <link>https://speciale.ar/publication/securequery/</link>
-      <pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/securequery/</guid>
-      <description>Video  -- </description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Image-Based Localization</title>
-      <link>https://speciale.ar/publication/secureloc/</link>
-      <pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secureloc/</guid>
-      <description>Video  </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Sudipta N. Sinha | Pablo Speciale</title><link>https://speciale.ar/authors/sudipta-n.-sinha/</link><atom:link href="https://speciale.ar/authors/sudipta-n.-sinha/index.xml" rel="self" type="application/rss+xml"/><description>Sudipta N. Sinha</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jul 2019 00:00:00 +0000</lastBuildDate><item><title>Privacy Preserving Image Queries for Camera Localization</title><link>https://speciale.ar/publication/securequery/</link><pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/securequery/</guid><description>&lt;!-- &lt;h3&gt;Video&lt;/h3&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20201116224615if_/https://www.cvg.ethz.ch/research/SecureQuery/paper/PSpeciale2019ICCV_oral.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+--&gt;</description></item><item><title>Privacy Preserving Image-Based Localization</title><link>https://speciale.ar/publication/secureloc/</link><pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secureloc/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507141535if_/https://www.cvg.ethz.ch/research/SecureLoc/paper/PSpeciale2019CVPR.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</description></item></channel></rss>

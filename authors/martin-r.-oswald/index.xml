@@ -1,60 +1,12 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Martin R. Oswald on </title>
-    <link>https://speciale.ar/authors/martin-r.-oswald/</link>
-    <description>Recent content in Martin R. Oswald on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/authors/martin-r.-oswald/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Consensus Maximization for Semantic Region Correspondences</title>
-      <link>https://speciale.ar/publication/secon/</link>
-      <pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secon/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Consensus Maximization with Linear Matrix Inequality Constraints</title>
-      <link>https://speciale.ar/publication/conmax/</link>
-      <pubDate>Sat, 01 Jul 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/conmax/</guid>
-      <description>   </description>
-    </item>
-    
-    <item>
-      <title>Real-Time View Correction for Mobile Devices</title>
-      <link>https://speciale.ar/publication/view-correction/</link>
-      <pubDate>Mon, 08 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/view-correction/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Indoor Scan2BIM: Building Information Models of House Interiors</title>
-      <link>https://speciale.ar/publication/scan2bim/</link>
-      <pubDate>Mon, 01 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/scan2bim/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Symmetry Prior for Convex Variational 3D Reconstruction</title>
-      <link>https://speciale.ar/publication/symrec/</link>
-      <pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/symrec/</guid>
-      <description>Video   </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Martin R. Oswald | Pablo Speciale</title><link>https://speciale.ar/authors/martin-r.-oswald/</link><atom:link href="https://speciale.ar/authors/martin-r.-oswald/index.xml" rel="self" type="application/rss+xml"/><description>Martin R. Oswald</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 01 Jun 2018 00:00:00 +0000</lastBuildDate><item><title>Consensus Maximization for Semantic Region Correspondences</title><link>https://speciale.ar/publication/secon/</link><pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secon/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/jlM6iIvAImA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Consensus Maximization with Linear Matrix Inequality Constraints</title><link>https://speciale.ar/publication/conmax/</link><pubDate>Sat, 01 Jul 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/conmax/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/yV1wXknpG1U?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Real-Time View Correction for Mobile Devices</title><link>https://speciale.ar/publication/view-correction/</link><pubDate>Mon, 08 May 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/view-correction/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/2F7WpfbvnhU?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Indoor Scan2BIM: Building Information Models of House Interiors</title><link>https://speciale.ar/publication/scan2bim/</link><pubDate>Mon, 01 May 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/scan2bim/</guid><description>&lt;p&gt;&lt;img src="teaser.jpg" itemprop="image"&gt;&lt;/img&gt;&lt;/p&gt;</description></item><item><title>A Symmetry Prior for Convex Variational 3D Reconstruction</title><link>https://speciale.ar/publication/symrec/</link><pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/symrec/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/chYqoWHbgjY?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>

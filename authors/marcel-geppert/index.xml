@@ -1,34 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Marcel Geppert on </title>
-    <link>https://speciale.ar/authors/marcel-geppert/</link>
-    <description>Recent content in Marcel Geppert on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sat, 19 Jun 2021 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/authors/marcel-geppert/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Privacy Preserving Localization and Mapping from Uncalibrated Cameras</title>
-      <link>https://speciale.ar/publication/pp_loc_map/</link>
-      <pubDate>Sat, 19 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/pp_loc_map/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Structure-from-Motion</title>
-      <link>https://speciale.ar/publication/privacypreservingsfm/</link>
-      <pubDate>Mon, 24 Aug 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/privacypreservingsfm/</guid>
-      <description>Video ECCV Magazine Edition ECCV 2020 Daily - Thursday
-ECCV Short Video  ECCV Full Video  </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Marcel Geppert | Pablo Speciale</title><link>https://speciale.ar/authors/marcel-geppert/</link><atom:link href="https://speciale.ar/authors/marcel-geppert/index.xml" rel="self" type="application/rss+xml"/><description>Marcel Geppert</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 19 Jun 2021 00:00:00 +0000</lastBuildDate><item><title>Privacy Preserving Localization and Mapping from Uncalibrated Cameras</title><link>https://speciale.ar/publication/pp_loc_map/</link><pubDate>Sat, 19 Jun 2021 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/pp_loc_map/</guid><description/></item><item><title>Privacy Preserving Structure-from-Motion</title><link>https://speciale.ar/publication/privacypreservingsfm/</link><pubDate>Mon, 24 Aug 2020 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/privacypreservingsfm/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;h2&gt;ECCV Magazine Edition&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.rsipvision.com/ECCV2020-Thursday/#page=4" class="fbp-embed" data-fbp-lightbox="yes" data-fbp-width="640px" data-fbp-height="480px" data-fbp-method="site" data-fbp-version="2020.2.2" style="max-width: 100%"&gt;ECCV 2020 Daily - Thursday&lt;/a&gt;&lt;script async defer src="https://www.rsipvision.com/ECCV2020-Thursday/files/html/static/embed.js?uni=62645ad290e72dbe0614b825d4456109"&gt;&lt;/script&gt;&lt;/p&gt;
+&lt;h2&gt;ECCV Short Video&lt;/h2&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507190724if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_short.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+&lt;h2&gt;ECCV Full Video&lt;/h2&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507185126if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_talk.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</description></item></channel></rss>

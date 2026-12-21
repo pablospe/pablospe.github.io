@@ -1,133 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>3D Reconstruction on </title>
-    <link>https://speciale.ar/tags/3d-reconstruction/</link>
-    <description>Recent content in 3D Reconstruction on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 15 Nov 2022 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/tags/3d-reconstruction/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>LaMAR: Benchmarking Localization and Mapping for AR</title>
-      <link>https://speciale.ar/publication/lamar/</link>
-      <pubDate>Tue, 15 Nov 2022 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/lamar/</guid>
-      <description>Video  </description>
-    </item>
-    
-    <item>
-      <title>PatchmatchNet: Learned Multi-View Patchmatch Stereo</title>
-      <link>https://speciale.ar/publication/patchmatchnet/</link>
-      <pubDate>Mon, 21 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/patchmatchnet/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>DeepVideoMVS: Multi-View Stereo on Video With Recurrent Spatio-Temporal Fusion</title>
-      <link>https://speciale.ar/publication/deep-video-mvs/</link>
-      <pubDate>Sun, 20 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/deep-video-mvs/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Localization and Mapping from Uncalibrated Cameras</title>
-      <link>https://speciale.ar/publication/pp_loc_map/</link>
-      <pubDate>Sat, 19 Jun 2021 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/pp_loc_map/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Structure-from-Motion</title>
-      <link>https://speciale.ar/publication/privacypreservingsfm/</link>
-      <pubDate>Mon, 24 Aug 2020 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/privacypreservingsfm/</guid>
-      <description>Video ECCV Magazine Edition ECCV 2020 Daily - Thursday
-ECCV Short Video  ECCV Full Video  </description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Image Queries for Camera Localization</title>
-      <link>https://speciale.ar/publication/securequery/</link>
-      <pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/securequery/</guid>
-      <description>Video  -- </description>
-    </item>
-    
-    <item>
-      <title>Privacy Preserving Image-Based Localization</title>
-      <link>https://speciale.ar/publication/secureloc/</link>
-      <pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secureloc/</guid>
-      <description>Video  </description>
-    </item>
-    
-    <item>
-      <title>Consensus Maximization for Semantic Region Correspondences</title>
-      <link>https://speciale.ar/publication/secon/</link>
-      <pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/secon/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Real-Time View Correction for Mobile Devices</title>
-      <link>https://speciale.ar/publication/view-correction/</link>
-      <pubDate>Mon, 08 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/view-correction/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Indoor Scan2BIM: Building Information Models of House Interiors</title>
-      <link>https://speciale.ar/publication/scan2bim/</link>
-      <pubDate>Mon, 01 May 2017 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/scan2bim/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Symmetry Prior for Convex Variational 3D Reconstruction</title>
-      <link>https://speciale.ar/publication/symrec/</link>
-      <pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/symrec/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Indoor-Outdoor 3D Reconstruction Alignment</title>
-      <link>https://speciale.ar/publication/in-n-out/</link>
-      <pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/in-n-out/</guid>
-      <description>Video   </description>
-    </item>
-    
-    <item>
-      <title>Turning mobile phones into 3D scanners</title>
-      <link>https://speciale.ar/publication/eth_mobile/</link>
-      <pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/eth_mobile/</guid>
-      <description>   </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>3D Reconstruction | Pablo Speciale</title><link>https://speciale.ar/tags/3d-reconstruction/</link><atom:link href="https://speciale.ar/tags/3d-reconstruction/index.xml" rel="self" type="application/rss+xml"/><description>3D Reconstruction</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 15 Nov 2022 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>3D Reconstruction</title><link>https://speciale.ar/tags/3d-reconstruction/</link></image><item><title>LaMAR: Benchmarking Localization and Mapping for AR</title><link>https://speciale.ar/publication/lamar/</link><pubDate>Tue, 15 Nov 2022 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/lamar/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;iframe width="700" height="400" src="https://www.youtube.com/embed/32XsRli2coo" title="[ECCV 2022] LaMAR: Benchmarking Localization and Mapping for Augmented Reality" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>PatchmatchNet: Learned Multi-View Patchmatch Stereo</title><link>https://speciale.ar/publication/patchmatchnet/</link><pubDate>Mon, 21 Jun 2021 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/patchmatchnet/</guid><description/></item><item><title>DeepVideoMVS: Multi-View Stereo on Video With Recurrent Spatio-Temporal Fusion</title><link>https://speciale.ar/publication/deep-video-mvs/</link><pubDate>Sun, 20 Jun 2021 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/deep-video-mvs/</guid><description/></item><item><title>Privacy Preserving Localization and Mapping from Uncalibrated Cameras</title><link>https://speciale.ar/publication/pp_loc_map/</link><pubDate>Sat, 19 Jun 2021 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/pp_loc_map/</guid><description/></item><item><title>Privacy Preserving Structure-from-Motion</title><link>https://speciale.ar/publication/privacypreservingsfm/</link><pubDate>Mon, 24 Aug 2020 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/privacypreservingsfm/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;h2&gt;ECCV Magazine Edition&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.rsipvision.com/ECCV2020-Thursday/#page=4" class="fbp-embed" data-fbp-lightbox="yes" data-fbp-width="640px" data-fbp-height="480px" data-fbp-method="site" data-fbp-version="2020.2.2" style="max-width: 100%"&gt;ECCV 2020 Daily - Thursday&lt;/a&gt;&lt;script async defer src="https://www.rsipvision.com/ECCV2020-Thursday/files/html/static/embed.js?uni=62645ad290e72dbe0614b825d4456109"&gt;&lt;/script&gt;&lt;/p&gt;
+&lt;h2&gt;ECCV Short Video&lt;/h2&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507190724if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_short.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+&lt;h2&gt;ECCV Full Video&lt;/h2&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507185126if_/https://cvg.ethz.ch/research/privacy-preserving-sfm/videos/Geppert2020ECCV_talk.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</description></item><item><title>Privacy Preserving Image Queries for Camera Localization</title><link>https://speciale.ar/publication/securequery/</link><pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/securequery/</guid><description>&lt;!-- &lt;h3&gt;Video&lt;/h3&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20201116224615if_/https://www.cvg.ethz.ch/research/SecureQuery/paper/PSpeciale2019ICCV_oral.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+--&gt;</description></item><item><title>Privacy Preserving Image-Based Localization</title><link>https://speciale.ar/publication/secureloc/</link><pubDate>Wed, 01 May 2019 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secureloc/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;video controls &gt;
+&lt;source src="https://web.archive.org/web/20210507141535if_/https://www.cvg.ethz.ch/research/SecureLoc/paper/PSpeciale2019CVPR.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</description></item><item><title>Consensus Maximization for Semantic Region Correspondences</title><link>https://speciale.ar/publication/secon/</link><pubDate>Fri, 01 Jun 2018 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/secon/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/jlM6iIvAImA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Real-Time View Correction for Mobile Devices</title><link>https://speciale.ar/publication/view-correction/</link><pubDate>Mon, 08 May 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/view-correction/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/2F7WpfbvnhU?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Indoor Scan2BIM: Building Information Models of House Interiors</title><link>https://speciale.ar/publication/scan2bim/</link><pubDate>Mon, 01 May 2017 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/scan2bim/</guid><description>&lt;p&gt;&lt;img src="teaser.jpg" itemprop="image"&gt;&lt;/img&gt;&lt;/p&gt;</description></item><item><title>A Symmetry Prior for Convex Variational 3D Reconstruction</title><link>https://speciale.ar/publication/symrec/</link><pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/symrec/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/chYqoWHbgjY?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Indoor-Outdoor 3D Reconstruction Alignment</title><link>https://speciale.ar/publication/in-n-out/</link><pubDate>Sat, 08 Oct 2016 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/in-n-out/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Gcig9f_Sp8c?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item><item><title>Turning mobile phones into 3D scanners</title><link>https://speciale.ar/publication/eth_mobile/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/eth_mobile/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/36PFT6SkYMI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>

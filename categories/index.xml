@@ -1,14 +1,1 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Categories on </title>
-    <link>https://speciale.ar/categories/</link>
-    <description>Recent content in Categories on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    
-	<atom:link href="https://speciale.ar/categories/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>categories | Pablo Speciale</title><link>https://speciale.ar/categories/</link><atom:link href="https://speciale.ar/categories/index.xml" rel="self" type="application/rss+xml"/><description>categories</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>categories</title><link>https://speciale.ar/categories/</link></image></channel></rss>

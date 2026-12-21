@@ -1,24 +1,3 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>SLAM on </title>
-    <link>https://speciale.ar/tags/slam/</link>
-    <description>Recent content in SLAM on </description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 01 Jul 2014 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://speciale.ar/tags/slam/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Turning mobile phones into 3D scanners</title>
-      <link>https://speciale.ar/publication/eth_mobile/</link>
-      <pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate>
-      
-      <guid>https://speciale.ar/publication/eth_mobile/</guid>
-      <description>   </description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SLAM | Pablo Speciale</title><link>https://speciale.ar/tags/slam/</link><atom:link href="https://speciale.ar/tags/slam/index.xml" rel="self" type="application/rss+xml"/><description>SLAM</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Jul 2014 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>SLAM</title><link>https://speciale.ar/tags/slam/</link></image><item><title>Turning mobile phones into 3D scanners</title><link>https://speciale.ar/publication/eth_mobile/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/eth_mobile/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/36PFT6SkYMI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>
