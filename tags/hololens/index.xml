@@ -1,2 +1,15 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>HoloLens | Pablo Speciale</title><link>https://speciale.ar/tags/hololens/</link><atom:link href="https://speciale.ar/tags/hololens/index.xml" rel="self" type="application/rss+xml"/><description>HoloLens</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 15 Nov 2022 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>HoloLens</title><link>https://speciale.ar/tags/hololens/</link></image><item><title>LaMAR: Benchmarking Localization and Mapping for AR</title><link>https://speciale.ar/publication/lamar/</link><pubDate>Tue, 15 Nov 2022 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/lamar/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>HoloLens | Pablo Speciale</title><link>https://speciale.ar/tags/hololens/</link><atom:link href="https://speciale.ar/tags/hololens/index.xml" rel="self" type="application/rss+xml"/><description>HoloLens</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>HoloLens</title><link>https://speciale.ar/tags/hololens/</link></image><item><title>Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs</title><link>https://speciale.ar/publication/polygraph/</link><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/polygraph/</guid><description>&lt;h3&gt;Results&lt;/h3&gt;
+&lt;p&gt;
+&lt;figure &gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="Multi-session trajectories anchored across HoloLens, iOS and Spot sessions"
+srcset="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp 320w, https://speciale.ar/publication/polygraph/results_hu_35499282f8dbe75f.webp 480w, https://speciale.ar/publication/polygraph/results_hu_13057d130725637b.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp"
+width="760"
+height="283"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>LaMAR: Benchmarking Localization and Mapping for AR</title><link>https://speciale.ar/publication/lamar/</link><pubDate>Tue, 15 Nov 2022 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/lamar/</guid><description>&lt;h3&gt;Video&lt;/h3&gt;
 &lt;iframe width="700" height="400" src="https://www.youtube.com/embed/32XsRli2coo" title="[ECCV 2022] LaMAR: Benchmarking Localization and Mapping for Augmented Reality" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen&gt;&lt;/iframe&gt;</description></item></channel></rss>

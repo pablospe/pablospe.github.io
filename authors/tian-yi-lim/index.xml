@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tian Yi Lim | Pablo Speciale</title><link>https://speciale.ar/authors/tian-yi-lim/</link><atom:link href="https://speciale.ar/authors/tian-yi-lim/index.xml" rel="self" type="application/rss+xml"/><description>Tian Yi Lim</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate><item><title>Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs</title><link>https://speciale.ar/publication/polygraph/</link><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/polygraph/</guid><description>&lt;h3&gt;Results&lt;/h3&gt;
+&lt;p&gt;
+&lt;figure &gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="Multi-session trajectories anchored across HoloLens, iOS and Spot sessions"
+srcset="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp 320w, https://speciale.ar/publication/polygraph/results_hu_35499282f8dbe75f.webp 480w, https://speciale.ar/publication/polygraph/results_hu_13057d130725637b.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp"
+width="760"
+height="283"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item></channel></rss>

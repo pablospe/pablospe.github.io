@@ -1,3 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SLAM | Pablo Speciale</title><link>https://speciale.ar/tags/slam/</link><atom:link href="https://speciale.ar/tags/slam/index.xml" rel="self" type="application/rss+xml"/><description>SLAM</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Jul 2014 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>SLAM</title><link>https://speciale.ar/tags/slam/</link></image><item><title>Turning mobile phones into 3D scanners</title><link>https://speciale.ar/publication/eth_mobile/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/eth_mobile/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SLAM | Pablo Speciale</title><link>https://speciale.ar/tags/slam/</link><atom:link href="https://speciale.ar/tags/slam/index.xml" rel="self" type="application/rss+xml"/><description>SLAM</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://speciale.ar/media/icon_hu_43e9b988eb10b7a.png</url><title>SLAM</title><link>https://speciale.ar/tags/slam/</link></image><item><title>Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs</title><link>https://speciale.ar/publication/polygraph/</link><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/polygraph/</guid><description>&lt;h3&gt;Results&lt;/h3&gt;
+&lt;p&gt;
+&lt;figure &gt;
+&lt;div class="flex justify-center "&gt;
+&lt;div class="w-full" &gt;
+&lt;img alt="Multi-session trajectories anchored across HoloLens, iOS and Spot sessions"
+srcset="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp 320w, https://speciale.ar/publication/polygraph/results_hu_35499282f8dbe75f.webp 480w, https://speciale.ar/publication/polygraph/results_hu_13057d130725637b.webp 760w"
+sizes="(max-width: 480px) 100vw, (max-width: 768px) 90vw, (max-width: 1024px) 80vw, 760px"
+src="https://speciale.ar/publication/polygraph/results_hu_ec3d0b275afaff4.webp"
+width="760"
+height="283"
+loading="lazy" data-zoomable /&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;</description></item><item><title>Turning mobile phones into 3D scanners</title><link>https://speciale.ar/publication/eth_mobile/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://speciale.ar/publication/eth_mobile/</guid><description>&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
 &lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/36PFT6SkYMI?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
 &lt;/div&gt;</description></item></channel></rss>
